@@ -23,6 +23,14 @@ members:
       description: Postdoc (2026-)
       website: https://colemanhaley.com/
       picture: images/jpg/2026/common/coleman.jpg
+    - name: Benjamin Suter
+      description: Visiting PhD student (2026)
+      website: https://www.linkedin.com/in/benjaminsuter/
+      picture: images/jpg/2026/common/benjamin.jpg
+    - name: Gianluca Vico
+      description: Visiting PhD student (2026)
+      website: https://www.linkedin.com/in/gianluca-vico/
+      picture: images/jpg/2026/common/gianluca.jpg
 
 affiliated:
   title: Affiliated members
