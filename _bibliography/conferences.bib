@@ -1,23 +1,36 @@
 @string{acl = {Association for Computational Linguistics,}}
 
-@inproceedings{poelman2026qq,
-  title = {{{QQ}}: {{A Language Metadata Toolkit}} for {{Multilingual NLP}}},
-  booktitle = {Proceedings of the 2026 {{Conference}} on {{Empirical Methods}} in {{Natural Language Processing}}: {{System Demonstrations}}},
-  author = {Poelman, Wessel and Chen, Yiyi and {de Lhoneux}, Miryam},
-  year = 2026,
-  url = {https://arxiv.org/abs/2603.00620},
-  abbr = {EMNLP},
-  bibtex_show = true,
+@inproceedings{poelman-etal-2026-qq,
+    title = "{QQ}: A Language Metadata Toolkit for Multilingual {NLP}",
+    author = "Poelman, Wessel  and
+      Chen, Yiyi  and
+      {de Lhoneux}, Miryam",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-demos.27/",
+    pages = "275--285",
+    abstract = "Multilingual NLP research increasingly involves hundreds or thousands of languages across different datasets. Managing, discovering, and reporting language metadata becomes a common hurdle at these scales. We present QQ, a metadata toolkit and browser explorer. QQ compiles language metadata sources into a graph of language varieties, scripts, regions, identifiers, names, and relations, and exposes it through a Python API, a command-line interface, and a browser-based explorer. Users can normalize identifiers, retrieve metadata, traverse relations, and discover which external resources contain a language. We demonstrate QQ on three workflows: an audit of the HuggingFace Hub, linking resources that use different identifier systems, and generating reproducible language-reporting tables. QQ supports FAIR-oriented metadata practices through versioning, open formats, and reusable interfaces.",
+    abbr = {EMNLP Demo},
+    bibtex_show = true,
 }
-
-@inproceedings{zhang2026seeinga,
-  title = {Seeing the {{Unseen}}: {{Visual Similarity}} for {{Pixel Language Model Adaptation}}},
-  booktitle = {Proceedings of the 2026 {{Conference}} on {{Empirical Methods}} in {{Natural Language Processing}}},
-  author = {Zhang, Ran and {de Lhoneux}, Miryam and Poelman, Wessel},
-  year = 2026,
-  url = {http://arxiv.org/abs/2608.30541},
-  abbr = {EMNLP},
-  bibtex_show = true,
+@inproceedings{zhang-etal-2026-seeing,
+    title = "Seeing the Unseen: Visual Similarity for Pixel Language Model Adaptation",
+    author = "Zhang, Ran  and
+      {de Lhoneux}, Miryam  and
+      Poelman, Wessel",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1509/",
+    pages = "34454--34471",
+    abstract = "Pixel-based language models (LMs) replace traditional tokenizers by processing rendered images of text, making cross-lingual transfer heavily dependent on the visual and structural properties of writing systems. However, the dynamics of adapting these models to low-resource languages with complex morphology and written in unique scripts are not yet explored. Using Tibetan as a case study, we analyze how continued pre-training of pixel-based LMs is influenced by data scale, initial script exposure, and cross-lingual transfer from languages written in other Brahmic scripts. We introduce four rendering-level metrics to quantify visual script similarity. We evaluate downstream performance across three tasks. Our results show that higher orthographic proximity enhances semantic transfer, even under severe data constraints. Additionally, we find a performance asymmetry based on the pre-training starting point: while multilingual pre-training (PIXEL-M4) has stronger initial performance, its capacity for subsequent adaptation seems to be constrained, whereas adapting a monolingual model (PIXEL) with mixed scripts yields more gains on sentence-level tasks. Our metrics and case study offer empirical observations that could help inform data selection and script adaptation choices when working with pixel-based models in similar low-resource settings.",
+    abbr = {EMNLP},
+    bibtex_show = true,
 }
 
 @inproceedings{tatariyaHowGoodYour2026,
